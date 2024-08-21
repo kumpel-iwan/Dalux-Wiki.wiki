@@ -6,6 +6,8 @@ Chciałbym sprawdzić czy wszystko działa (macie poprawne licencje itd.), dlate
 
 Jest super prosty i jest do zdobycia **nagroda** na koniec!
 
+[siema](https://github.com/kumpel-iwan/Dalux-Wiki/wiki/siema)
+
 1. Zaloguj się na: [[Log in - Dalux](https://build.dalux.com/client/login)](https://build.dalux.com/client/login)
 2. Wybierz nasz projekt:
 
